@@ -54,6 +54,11 @@ Data / Business / BI Analyst, MS in Management Information Systems at Iowa State
 
 ### 📊 Featured Projects
 
+#### 🌉 [say2](https://github.com/Venkatanarayanamallineni/Say2)
+Your website, now taking questions. Paste a small business's link, add one line of code, and a chat bubble answers customers from the site's own pages and PDFs, any time. If the site doesn't say, it doesn't guess: the question goes to the owner, and their one answer teaches every future customer. **184/184** hard test questions correct · **0** made-up prices · ~**2.3 s** per answer. Built for the NVIDIA x Nebius Global AI Hackathon.
+[Live demo](https://say2.onrender.com) · [Demo video](https://youtu.be/yujQ2EIBKjc)
+`Python` `FastAPI` `NVIDIA Nemotron` `Nebius` `JavaScript`
+
 #### 🌪️ [Far From Sober](https://github.com/Venkatanarayanamallineni/far-from-sober)
 Ames, IA liquor sales, 2018–2026. Sales grew **3.5x** from Pre- to Post-COVID traced through 4M+ transactions, tied to Cyclone gameday spending, and verified by hand against raw totals before a single number made the dashboard.
 `Tableau` `Power BI` `DAX` `SQL`
@@ -74,6 +79,13 @@ Live AI sustainability platform for ISU students, built from zero coding backgro
 ---
 
 ### 🚀 What I'm building right now
+
+
+**[say2](https://say2.onrender.com)** (said "setu", Sanskrit for bridge): a chat assistant any small business can add to its website in about a minute. Cafés, salons, bookstores, shops. Next up: automatic re-reading of sites, booking links, and getting it into the hands of local businesses.
+
+It started with a simple picture: a family at 10 PM, planning a road trip, wondering if a local café is dog friendly or has a high chair. The answer is buried in a menu PDF, or nowhere, and nobody is at the counter to ask. So they go to the drive-thru. Small businesses lose those customers every night. say2 answers for them, honestly, and when the site doesn't say, it asks the owner instead of guessing.
+
+Next up: automatic re-reading of sites, booking links, and taking it door to door to local businesses in Ames.
 
 **[Cynergy](https://cynergy-isu.vercel.app)** a live AI-powered sustainability platform for ISU students, built from zero coding background using generative AI as a technical co-pilot. Deployed in production, validated at the AI@ISU competition.
 
