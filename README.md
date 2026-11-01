@@ -1,20 +1,20 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070708,100:4a1814&height=190&section=header&text=Venkat%20Mallineni&fontColor=dcd6cd&fontSize=50&fontAlignY=36&desc=Analyst%20%C2%B7%20Builder%20%C2%B7%20Iowa&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Venkat Mallineni" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d1a,35:1e1a3a,70:3d1e3a,100:6b2f3f&height=230&section=header&text=Venkat%20Mallineni&fontColor=f3e6da&fontSize=58&fontAlignY=36&desc=I%20find%20where%20work%20breaks%2C%20then%20build%20the%20fix.&descSize=18&descAlignY=56&descColor=c9b3a8&animation=fadeIn" width="100%" alt="Venkat Mallineni" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=3200&pause=1000&color=C4514A&center=true&vCenter=true&width=700&lines=I+find+where+work+breaks%2C+then+build+the+fix.;Data+%C2%B7+BI+%C2%B7+Business+Analyst;Shipped+say2%2C+a+live+AI+front+desk;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+analyst+roles+from+Jan+2027" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=3200&pause=1000&color=D4A59A&center=true&vCenter=true&width=700&lines=I+find+where+work+breaks%2C+then+build+the+fix.;Data+%C2%B7+BI+%C2%B7+Business+Analyst;Shipped+say2%2C+a+live+AI+front+desk;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+analyst+roles+from+Jan+2027" alt="Typing intro" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-C4514A?style=for-the-badge&logo=githubpages&logoColor=white)](https://venkatanarayanamallineni.github.io/)
-[![say2](https://img.shields.io/badge/say2-Live-1a1918?style=for-the-badge&labelColor=4a1814&logoColor=white)](https://www.getsay2.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1918?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-n-m/)
-[![Email](https://img.shields.io/badge/Email-1a1918?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkata92212@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6b2f3f?style=for-the-badge&logo=githubpages&logoColor=f3e6da)](https://venkatanarayanamallineni.github.io/)
+[![say2](https://img.shields.io/badge/say2-Live_now-1d4a4a?style=for-the-badge&labelColor=3d1e3a)](https://www.getsay2.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-23345e?style=for-the-badge&logo=linkedin&logoColor=f3e6da)](https://www.linkedin.com/in/venkat-n-m/)
+[![Email](https://img.shields.io/badge/Email-3b2a52?style=for-the-badge&logo=gmail&logoColor=f3e6da)](mailto:venkata92212@gmail.com)
 
 <br>
 
-<img src="https://img.shields.io/badge/184%2F184-say2_test_questions_passed-1a1918?style=for-the-badge&labelColor=C4514A" />
-<img src="https://img.shields.io/badge/3.5×-Ames_sales_growth_traced-1a1918?style=for-the-badge&labelColor=4a1814" />
-<img src="https://img.shields.io/badge/4M+-Transactions_processed-1a1918?style=for-the-badge&labelColor=4a1814" />
-<img src="https://img.shields.io/badge/98%25-On--time_across_20+_projects-1a1918?style=for-the-badge&labelColor=4a1814" />
+<img src="https://img.shields.io/badge/184%2F184-say2_test_questions_passed-15131c?style=for-the-badge&labelColor=6b2f3f" />
+<img src="https://img.shields.io/badge/3.5×-Ames_sales_growth_traced-15131c?style=for-the-badge&labelColor=1d4a4a" />
+<img src="https://img.shields.io/badge/4M+-Transactions_processed-15131c?style=for-the-badge&labelColor=3b2a52" />
+<img src="https://img.shields.io/badge/98%25-On--time_across_20+_projects-15131c?style=for-the-badge&labelColor=23345e" />
 
 </div>
 
@@ -36,13 +36,13 @@ M.S. Management Information Systems at Iowa State University's Ivy College of Bu
 <img src="https://skillicons.dev/icons?i=python,postgres,react,firebase,js,git,vscode,azure&theme=dark" />
 <br><br>
 
-![Power BI](https://img.shields.io/badge/Power_BI-1a1918?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Tableau](https://img.shields.io/badge/Tableau-1a1918?style=flat-square&logo=tableau&logoColor=E97627)
-![SQL](https://img.shields.io/badge/SQL-1a1918?style=flat-square&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-1a1918?style=flat-square&logo=microsoftexcel&logoColor=21A366)
-![Generative AI](https://img.shields.io/badge/Generative_AI-1a1918?style=flat-square&logo=openai&logoColor=white)
-![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-1a1918?style=flat-square&logo=nvidia&logoColor=76B900)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-1a1918?style=flat-square&logo=jira&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-15131c?style=flat-square&logo=powerbi&logoColor=F2C811)
+![Tableau](https://img.shields.io/badge/Tableau-15131c?style=flat-square&logo=tableau&logoColor=E97627)
+![SQL](https://img.shields.io/badge/SQL-15131c?style=flat-square&logo=postgresql&logoColor=6FA8DC)
+![Excel](https://img.shields.io/badge/Excel-15131c?style=flat-square&logo=microsoftexcel&logoColor=21A366)
+![Generative AI](https://img.shields.io/badge/Generative_AI-15131c?style=flat-square&logo=openai&logoColor=f3e6da)
+![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-15131c?style=flat-square&logo=nvidia&logoColor=76B900)
+![Agile](https://img.shields.io/badge/Agile%2FScrum-15131c?style=flat-square&logo=jira&logoColor=4C9AFF)
 
 </div>
 
@@ -65,7 +65,7 @@ Moves playlists between Spotify and YouTube, with imports from YouTube Music, De
 `JavaScript` `Chrome Extension`
 
 #### 🌱 [Cynergy](https://cynergy-isu.vercel.app) · sustainability platform for ISU students
-Peer marketplace, sustainability habits and a recycling locator, taken from idea to a live app for the ISU Applied AI Challenge 2026. I wrote the requirements, designed the experience and ran the testing. 
+Peer marketplace, sustainability habits and a recycling locator, taken from idea to a live app for the ISU Applied AI Challenge 2026. I wrote the requirements, designed the experience and ran the testing.
 `React` `Firebase` `Leaflet` `GenAI`
 
 <details>
@@ -95,8 +95,8 @@ That raised a question I'm now researching with Dr. Townsend at Iowa State: when
 
 📫 **Let's talk** · [Portfolio](https://venkatanarayanamallineni.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkat-n-m/) · [Email](mailto:venkata92212@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=Venkatanarayanamallineni&style=flat-square&color=C4514A&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Venkatanarayanamallineni&style=flat-square&color=b07d8e&label=Profile+views" alt="Profile views" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a1814,100:070708&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6b2f3f,30:3d1e3a,65:1e1a3a,100:0b0d1a&height=110&section=footer" width="100%" alt="" />
