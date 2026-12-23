@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&size=22&duration=3200&pause=1000&color=E3B04B&center=true&vCenter=true&width=700&lines=Business+first.+AI+second.+Proof+always.;AI+Business+Analyst+%C2%B7+AI+Operations;Built+say2%2C+a+live+AI+front+desk;Built+Rolvi%2C+an+open-source+MCP+server;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+roles+from+Jan+2027" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&size=22&duration=3200&pause=1000&color=E3B04B&center=true&vCenter=true&width=700&lines=Business+first.+AI+second.+Proof+always.;AI+Business+Analyst+%C2%B7+AI+Operations;5+products+shipped.+Zero+waiting+for+permission.;184+hard+questions.+184+right+answers.;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+roles+from+Jan+2027" alt="Typing intro" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-e3b04b?style=for-the-badge&logo=githubpages&logoColor=0a0a09)](https://venkatanarayanamallineni.github.io/)
 [![say2](https://img.shields.io/badge/say2-Live_now-2a2213?style=for-the-badge&labelColor=161514)](https://www.getsay2.com)
@@ -14,7 +14,7 @@
 <img src="https://img.shields.io/badge/184%2F184-say2_test_questions_passed-161514?style=for-the-badge&labelColor=8a6420" alt="184/184 say2 test questions passed" />
 <img src="https://img.shields.io/badge/1.15M-Duplicate_rows_caught-161514?style=for-the-badge&labelColor=2f6b60" alt="1.15M duplicate rows caught" />
 <img src="https://img.shields.io/badge/98%25-On--time_across_20+_projects-161514?style=for-the-badge&labelColor=8a6420" alt="98% on-time across 20+ projects" />
-<img src="https://img.shields.io/badge/25%25-Less_rework_at_Flatirons-161514?style=for-the-badge&labelColor=2f6b60" alt="25% less rework at Flatirons" />
+<img src="https://img.shields.io/badge/5-Products_shipped-161514?style=for-the-badge&labelColor=2f6b60" alt="5 products shipped" />
 
 </div>
 
@@ -22,11 +22,14 @@
 
 ### 👋 About me
 
-I started with planes, moved to requirements, and now I build with AI. At Flatirons Solutions I kept 20+ aerospace documentation projects **98%** on time, and fixed a team handoff that cut rework by **25%** and saved 10+ hours a week.
+**Most analysts hand over a document. I hand over the document and the working product.**
 
-Since then I have built and launched AI products on my own, each one starting with a person and a problem.
+- 🚀 Shipped **5 products**: an AI front desk, an MCP server, a Chrome extension, a campus dining guide and a sustainability app.
+- 🔍 Caught **1.15 million** duplicate rows hiding in 25.7M rows of Iowa sales data, then built the checks that keep them out.
+- ✈️ Kept **20+** aerospace documentation projects **98%** on time at Flatirons Solutions. Fixed one broken handoff: **25%** less rework, 10+ hours back every week.
+- 🎓 Aeronautical engineering graduate. M.S. in MIS from Iowa State's Ivy College of Business, Dec 2026.
 
-M.S. Management Information Systems at Iowa State University's Ivy College of Business, Dec 2026. Open to **AI Business Analyst**, **Business Analyst** and **AI Operations** roles from Jan 2027.
+Got a messy problem? Good. I'm open to **AI Business Analyst**, **Business Analyst** and **AI Operations** roles from Jan 2027.
 
 ---
 
@@ -55,22 +58,22 @@ M.S. Management Information Systems at Iowa State University's Ivy College of Bu
 ### 📊 Featured work
 
 #### 🌉 [say2](https://www.getsay2.com) · an AI front desk for small businesses
-Paste a website link and say2 reads its pages and PDFs, then answers customers right on the site, with a source for each answer. If the site doesn't say, it asks the owner instead of guessing, and one reply answers every customer after. Built solo.
-<br>**184/184** hard test questions right · **0** made-up prices or links · [every question and answer](https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md)
+Small shops have nobody at the front desk at 10 PM. say2 is built to fix that. Paste a website link and say2 reads its pages and PDFs, then answers customers right on the site, with a source for each answer. If the site doesn't say, it asks the owner instead of guessing, and one reply answers every customer after. I wrote 184 questions to break it: typos, slang, price traps, prompt attacks. It didn't break. Built solo.
+<br>**184/184** hard test questions right · **0** made-up prices or links · **16/16** attacks handled · **2.3 s** average answer · [every question and answer](https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md)
 <br>`Python` `FastAPI` `NVIDIA Nemotron` `Nebius` `Groq` `JavaScript`
 
 #### 💼 [Rolvi](https://github.com/thetinichaos/rolvi) · which job offer leaves you more money?
-An open-source MCP server that works inside your AI app. It compares job offers by what is left after tax, rent, living costs, commute and moving, using public data, with a source for every number. I wrote the BRD before any code.
-<br>**21** tools · tax for **50 states + DC** · one-click install in Claude Desktop
+A bigger salary can leave you with less. Rolvi does the math nobody does. It is an open-source MCP server that works inside your AI app. It compares job offers by what is left after tax, rent, living costs, commute and moving, using public data, with a source for every number. I wrote the BRD before any code, then built it solo.
+<br>**21** tools · tax for **50 states + DC** · every US ZIP · one-click install in Claude Desktop
 <br>`MCP` `Python` `DuckDB` `SQL` `GitHub Actions`
 
 #### 🌪️ [Ames, Iowa: Season of Cyclones](https://public.tableau.com/views/AmesIowa/Story) · ten years of liquor sales
-Did COVID, students or football change how Ames buys? I found that 4.47% of the 25.7M statewide rows were copies, removed them, and added checks that stop a bad refresh. The story is in the Ames data: volume peaked in 2021, and Ames buys about 14% more liters in the days before a home game.
+Did COVID, students or football change how Ames buys? Before answering, I checked the data, and it was lying. 4.47% of the 25.7M statewide rows were copies. I removed them and added checks that stop a bad refresh. The story is in the Ames data: volume peaked in 2021, and Ames buys about 14% more liters in the days before a home game.
 <br>**1.15M** duplicate rows removed · **7** automatic checks · monthly refresh with n8n
 <br>`SQL` `DuckDB` `Tableau` `n8n` `Docker` `DMAIC`
 
 #### 🎵 [TuneRover](https://chromewebstore.google.com/detail/bdlohhhpedhehkailepmjbjaagjolbfm) · playlist transfer extension
-Moves and syncs playlists between Spotify and YouTube, with imports from YouTube Music, Deezer and Apple Music. Flags the songs it is not sure about so you can pick. No TuneRover account, nothing uploaded. · [Site](https://venkatanarayanamallineni.github.io/TuneRover-site/)
+Switching music apps should not cost you your playlists. TuneRover moves and syncs playlists between Spotify and YouTube, with imports from YouTube Music, Deezer and Apple Music. Flags the songs it is not sure about so you can pick. No TuneRover account, nothing uploaded. · [Site](https://venkatanarayanamallineni.github.io/TuneRover-site/)
 <br>**700+** installs · **95%+** of songs matched automatically
 <br>`JavaScript` `Chrome Extension`
 
