@@ -1,20 +1,20 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d1a,35:1e1a3a,70:3d1e3a,100:6b2f3f&height=230&section=header&text=Venkat%20Mallineni&fontColor=f3e6da&fontSize=58&fontAlignY=36&desc=I%20find%20where%20work%20breaks%2C%20then%20build%20the%20fix.&descSize=18&descAlignY=56&descColor=c9b3a8&animation=fadeIn" width="100%" alt="Venkat Mallineni" />
+<img src="./banner.svg" width="100%" alt="Venkat Mallineni, AI Business Analyst. I find where work breaks, then build the fix." />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=3200&pause=1000&color=D4A59A&center=true&vCenter=true&width=700&lines=I+find+where+work+breaks%2C+then+build+the+fix.;Data+%C2%B7+BI+%C2%B7+Business+Analyst;Shipped+say2%2C+a+live+AI+front+desk;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+analyst+roles+from+Jan+2027" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&size=22&duration=3200&pause=1000&color=E3B04B&center=true&vCenter=true&width=700&lines=Business+first.+AI+second.+Proof+always.;AI+Business+Analyst+%C2%B7+AI+Operations;Built+say2%2C+a+live+AI+front+desk;Built+Rolvi%2C+an+open-source+MCP+server;MS+in+MIS+%40+Iowa+State%2C+Dec+2026;Open+to+roles+from+Jan+2027" alt="Typing intro" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6b2f3f?style=for-the-badge&logo=githubpages&logoColor=f3e6da)](https://venkatanarayanamallineni.github.io/)
-[![say2](https://img.shields.io/badge/say2-Live_now-1d4a4a?style=for-the-badge&labelColor=3d1e3a)](https://www.getsay2.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-23345e?style=for-the-badge&logo=linkedin&logoColor=f3e6da)](https://www.linkedin.com/in/venkat-n-m/)
-[![Email](https://img.shields.io/badge/Email-3b2a52?style=for-the-badge&logo=gmail&logoColor=f3e6da)](mailto:venkata92212@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-e3b04b?style=for-the-badge&logo=githubpages&logoColor=0a0a09)](https://venkatanarayanamallineni.github.io/)
+[![say2](https://img.shields.io/badge/say2-Live_now-2a2213?style=for-the-badge&labelColor=161514)](https://www.getsay2.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161514?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YxZTZkMCIgZD0iTTIwLjQgMjAuNUgxN3YtNS42YzAtMS4zIDAtMy0xLjktM3MtMiAxLjQtMiAyLjl2NS43SDkuM1Y5aDMuNHYxLjZjLjUtMSAxLjYtMS45IDMuNC0xLjkgMy42IDAgNC4yIDIuNCA0LjIgNS41em0tMTUtMTNhMiAyIDAgMSAxIDAtNC4yIDIgMiAwIDAgMSAwIDQuMW0xLjcgMTNIMy42VjlIN3pNMjIuMiAwSDEuOFEuMi4yIDAgMS43djIwLjZxLjIgMS42IDEuOCAxLjdoMjAuNHExLjYtLjIgMS44LTEuN1YxLjdRMjMuOC4xIDIyLjIgMCIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/venkatmallineni)
+[![Email](https://img.shields.io/badge/Email-161514?style=for-the-badge&logo=gmail&logoColor=f1e6d0)](mailto:venkata92212@gmail.com)
 
 <br>
 
-<img src="https://img.shields.io/badge/184%2F184-say2_test_questions_passed-15131c?style=for-the-badge&labelColor=6b2f3f" />
-<img src="https://img.shields.io/badge/3.5×-Ames_sales_growth_traced-15131c?style=for-the-badge&labelColor=1d4a4a" />
-<img src="https://img.shields.io/badge/4M+-Transactions_processed-15131c?style=for-the-badge&labelColor=3b2a52" />
-<img src="https://img.shields.io/badge/98%25-On--time_across_20+_projects-15131c?style=for-the-badge&labelColor=23345e" />
+<img src="https://img.shields.io/badge/184%2F184-say2_test_questions_passed-161514?style=for-the-badge&labelColor=8a6420" alt="184/184 say2 test questions passed" />
+<img src="https://img.shields.io/badge/1.15M-Duplicate_rows_caught-161514?style=for-the-badge&labelColor=2f6b60" alt="1.15M duplicate rows caught" />
+<img src="https://img.shields.io/badge/98%25-On--time_across_20+_projects-161514?style=for-the-badge&labelColor=8a6420" alt="98% on-time across 20+ projects" />
+<img src="https://img.shields.io/badge/25%25-Less_rework_at_Flatirons-161514?style=for-the-badge&labelColor=2f6b60" alt="25% less rework at Flatirons" />
 
 </div>
 
@@ -22,27 +22,31 @@
 
 ### 👋 About me
 
-I find where work breaks, then build the fix. Two years keeping 20+ aerospace engineering projects on schedule at Flatirons Solutions, and this year I shipped a live AI product on my own.
+I started with planes, moved to requirements, and now I build with AI. At Flatirons Solutions I kept 20+ aerospace documentation projects **98%** on time, and fixed a team handoff that cut rework by **25%** and saved 10+ hours a week.
 
-M.S. Management Information Systems at Iowa State University's Ivy College of Business, graduating Dec 2026. Open to Data, Business, BI and AI Operations Analyst roles from Jan 2027.
+Since then I have built and launched AI products on my own, each one starting with a person and a problem.
 
-**Authorized to work in the U.S. on F-1 OPT.**
+M.S. Management Information Systems at Iowa State University's Ivy College of Business, Dec 2026. Open to **AI Business Analyst**, **Business Analyst** and **AI Operations** roles from Jan 2027.
 
 ---
 
 ### 🛠️ Tools I work with
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,postgres,react,firebase,js,git,vscode,azure&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,postgres,docker,react,firebase,js,git,vscode,azure&theme=dark" alt="Python, PostgreSQL, Docker, React, Firebase, JavaScript, Git, VS Code, Azure" />
 <br><br>
 
-![Power BI](https://img.shields.io/badge/Power_BI-15131c?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Tableau](https://img.shields.io/badge/Tableau-15131c?style=flat-square&logo=tableau&logoColor=E97627)
-![SQL](https://img.shields.io/badge/SQL-15131c?style=flat-square&logo=postgresql&logoColor=6FA8DC)
-![Excel](https://img.shields.io/badge/Excel-15131c?style=flat-square&logo=microsoftexcel&logoColor=21A366)
-![Generative AI](https://img.shields.io/badge/Generative_AI-15131c?style=flat-square&logo=openai&logoColor=f3e6da)
-![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-15131c?style=flat-square&logo=nvidia&logoColor=76B900)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-15131c?style=flat-square&logo=jira&logoColor=4C9AFF)
+![SQL](https://img.shields.io/badge/SQL-161514?style=flat-square&logo=postgresql&logoColor=6FA8DC)
+![DuckDB](https://img.shields.io/badge/DuckDB-161514?style=flat-square&logo=duckdb&logoColor=FFF000)
+![Power BI](https://img.shields.io/badge/Power_BI-161514?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YyYzgxMSIgZD0iTTEwIDEyYTEgMSAwIDAgMSAxIDF2MTFINGExIDEgMCAwIDEtMS0xVjEzYTEgMSAwIDAgMSAxLTF6bS0yLS41VjdhMSAxIDAgMCAxIDEtMWg2YTEgMSAwIDAgMSAxIDF2MTdoLTQuNVYxM2ExLjUgMS41IDAgMCAwLTEuNS0xLjV6bTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41eiIvPjwvc3ZnPg%3D%3D)
+![Tableau](https://img.shields.io/badge/Tableau-161514?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2U5NzYyNyIgZD0iTTExLjcuMnYyLjJoLTJWM2gydjIuMmguN1YzaDJ2LS42aC0yVi4ySDEyem02IDIuMnYzLjNoLTN2MWgzdjMuMWgxVjYuNmgzdi0xaC0zVjIuNWgtLjV6bS0xMi40LjF2My4yaC0zdjFoM3YzLjFoMVY2LjZoM3YtMWgtM1YyLjZoLS41em02IDUuM3YzLjZIOC4ydjEuMWgzLjN2My42aDEuMnYtMy42SDE2di0xLjFoLTMuNFY3LjhIMTJ6bTkuOCAxLjV2Mi4yaC0ydi44aDJ2Mi4zaC45di0yLjNoMnYtLjhoLTJWOS4zaC0uNXpNMiA5LjR2Mi4ySDB2LjZoMnYyLjJoLjZ2LTIuMmgydi0uNmgtMlY5LjRoLS4zek0xNy43IDE0djMuMmgtM3YxaDN2My4yaDFWMThoM3YtLjloLTNWMTRoLS41ek01LjIgMTR2My4yaC0zdjFoM3YzLjFoMS4xdi0zLjJoM3YtLjloLTNWMTRoLS41em02LjMgNC41djIuMmgtMnYuOWgydjIuMmgxdi0yLjJoMnYtLjhoLTJ2LTIuM0gxMnoiLz48L3N2Zz4%3D)
+![Excel](https://img.shields.io/badge/Excel-161514?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzIxYTM2NiIgZD0iTTIzIDEuNXEuNCAwIC43LjN0LjMuN3YxOXEwIC40LS4zLjd0LS43LjNIN3EtLjQgMC0uNy0uM3QtLjMtLjdWMThIMXEtLjQgMC0uNy0uM1QwIDE3VjdxMC0uNC4zLS43VDEgNmg1VjIuNXEwLS40LjMtLjd0LjctLjN6TTYgMTMuM2wxLjQgMi42aDIuMmwtMi40LTMuOCAyLjMtMy44aC0ybC0xLjMgMi40LS4xLjEtLjctMS4yLS42LTEuM0gyLjZMNC45IDEybC0yLjUgMy44aDIuMXptOC4zIDcuN3YtM0g3LjV2M3ptMC00LjV2LTMuN0gxMnYzLjd6bTAtNS4yVjcuNUgxMnYzLjh6bTAtNS4zVjNINy41djN6bTguMiAxNXYtM2gtNi43djN6bTAtNC41di0zLjdoLTYuN3YzLjd6bTAtNS4yVjcuNWgtNi43djMuOHptMC01LjNWM2gtNi43djNaIi8%2BPC9zdmc%2B)
+![n8n](https://img.shields.io/badge/n8n-161514?style=flat-square&logo=n8n&logoColor=EA4B71)
+![Power Automate](https://img.shields.io/badge/Power_Automate-161514?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzRjOWFmZiIgZD0ibTIwIDcuMiAzLjcgNC4xcS42LjcgMCAxLjRsLTcuNiA4LjUtLjcuM0g3LjN6TTYuOSAyMS41SDFBMSAxIDAgMCAxIC4zIDIwTDE1LjcgMi41bC40LjMgMy42IDRWN0w3IDIxLjJ6bTguMy0xOUw3IDExLjYuMyA0LjFBMSAxIDAgMCAxIDEgMi41eiIvPjwvc3ZnPg%3D%3D)
+![MCP](https://img.shields.io/badge/MCP-161514?style=flat-square&logo=modelcontextprotocol&logoColor=f1e6d0)
+![Claude Code](https://img.shields.io/badge/Claude_Code-161514?style=flat-square&logo=claude&logoColor=D97757)
+![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-161514?style=flat-square&logo=nvidia&logoColor=76B900)
+![Agile](https://img.shields.io/badge/Agile%2FScrum-161514?style=flat-square&logo=jira&logoColor=4C9AFF)
 
 </div>
 
@@ -51,22 +55,28 @@ M.S. Management Information Systems at Iowa State University's Ivy College of Bu
 ### 📊 Featured work
 
 #### 🌉 [say2](https://www.getsay2.com) · an AI front desk for small businesses
-Paste a website link and say2 reads every page and PDF, then answers customers right on the site, any time, with a source for each answer. If the site doesn't say, it asks the owner instead of guessing, and one reply answers every customer after. Built solo in under a month. Started as an NVIDIA x Nebius hackathon entry, now its own product.
-**184/184** hard test questions right · **0** made-up prices or links · [every question and answer](https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md)
-`Python` `FastAPI` `NVIDIA Nemotron` `Nebius` `Groq` `JavaScript`
+Paste a website link and say2 reads its pages and PDFs, then answers customers right on the site, with a source for each answer. If the site doesn't say, it asks the owner instead of guessing, and one reply answers every customer after. Built solo.
+<br>**184/184** hard test questions right · **0** made-up prices or links · [every question and answer](https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md)
+<br>`Python` `FastAPI` `NVIDIA Nemotron` `Nebius` `Groq` `JavaScript`
 
-#### 🌪️ [Far From Sober](https://github.com/Venkatanarayanamallineni/far-from-sober) · Ames liquor sales, COVID and gamedays
-Narrowed a 34M+ row statewide dataset to 4M+ Ames transactions, 2018 to 2026. Sales grew **3.5×** from pre to post COVID, with October peaks tied to Cyclone gamedays. Cross-checking caught a duplicate-row join bug that inflated totals **3.6×** before anything was published. · [Live dashboard](https://public.tableau.com/views/IowaLiquorSalesCOVIDImpactGamedayTrendsAmes/Amesstory)
-`SQL` `Tableau` `Power BI` `DAX`
+#### 💼 [Rolvi](https://github.com/thetinichaos/rolvi) · which job offer leaves you more money?
+An open-source MCP server that works inside your AI app. It compares job offers by what is left after tax, rent, living costs, commute and moving, using public data, with a source for every number. I wrote the BRD before any code.
+<br>**21** tools · tax for **50 states + DC** · one-click install in Claude Desktop
+<br>`MCP` `Python` `DuckDB` `SQL` `GitHub Actions`
 
-#### 🎵 [Tuneferry](https://chromewebstore.google.com/detail/bdlohhhpedhehkailepmjbjaagjolbfm) · playlist transfer extension
-Moves playlists between Spotify and YouTube, with imports from YouTube Music, Deezer, Apple Music and CSV/M3U. Skips covers and remixes, flags unsure matches. No servers, no accounts, no tracking.
-**95%+** of songs matched automatically
-`JavaScript` `Chrome Extension`
+#### 🌪️ [Ames, Iowa: Season of Cyclones](https://public.tableau.com/views/AmesIowa/Story) · ten years of liquor sales
+Did COVID, students or football change how Ames buys? I found that 4.47% of the 25.7M statewide rows were copies, removed them, and added checks that stop a bad refresh. The story is in the Ames data: volume peaked in 2021, and Ames buys about 14% more liters in the days before a home game.
+<br>**1.15M** duplicate rows removed · **7** automatic checks · monthly refresh with n8n
+<br>`SQL` `DuckDB` `Tableau` `n8n` `Docker` `DMAIC`
+
+#### 🎵 [TuneRover](https://chromewebstore.google.com/detail/bdlohhhpedhehkailepmjbjaagjolbfm) · playlist transfer extension
+Moves and syncs playlists between Spotify and YouTube, with imports from YouTube Music, Deezer and Apple Music. Flags the songs it is not sure about so you can pick. No TuneRover account, nothing uploaded. · [Site](https://venkatanarayanamallineni.github.io/TuneRover-site/)
+<br>**700+** installs · **95%+** of songs matched automatically
+<br>`JavaScript` `Chrome Extension`
 
 #### 🌱 [Cynergy](https://cynergy-isu.vercel.app) · sustainability platform for ISU students
-Peer marketplace, sustainability habits and a recycling locator, taken from idea to a live app for the ISU Applied AI Challenge 2026. I wrote the requirements, designed the experience and ran the testing.
-`React` `Firebase` `Leaflet` `GenAI`
+Peer marketplace, sustainability habits and a recycling locator, taken from idea to a live app for the ISU Applied AI Challenge 2026. I wrote the requirements, designed the experience and ran the testing. It later became the case study for my graduate research.
+<br>`React` `Firebase` `Leaflet` `GenAI`
 
 <details>
 <summary><b>📁 More projects</b></summary>
@@ -74,7 +84,8 @@ Peer marketplace, sustainability habits and a recycling locator, taken from idea
 
 | Project | What it does | Stack |
 |---|---|---|
-| ♻️ **[EcoTrack](https://github.com/Venkatanarayanamallineni/EcoTrack)** | Peer-to-peer donation marketplace inside Cynergy | React, Firebase, Leaflet |
+| 🍽️ **[Dining Now](https://venkatanarayanamallineni.github.io/Diningchat/)** ([code](https://github.com/Venkatanarayanamallineni/Diningchat)) | Unofficial ISU dining guide: what's open, menus and allergens. Rules, not AI, because answers had to be exact | JavaScript |
+| 🥃 **[Far From Sober](https://github.com/Venkatanarayanamallineni/far-from-sober)** | My first take on Ames liquor sales, before the rebuild above | SQL, Tableau, Power BI, DAX |
 | 🎬 **[Movie Analytics Platform](https://github.com/Venkatanarayanamallineni/MAP-Movie-Analytics-Platform)** | NLP classifier, 82% accuracy on 50K+ reviews; ETL on 1M+ records | Python, SQL, Power BI, Azure |
 | 💧 **[Iowa Water Quality Analytics](https://github.com/Venkatanarayanamallineni/Iowa-Water-Quality-Decision-Analytics)** | Composite policy scoring across 100+ Iowa communities | Python, Tableau |
 | 📈 **[Global Superstore Analytics](https://github.com/Venkatanarayanamallineni/Global-Superstore-Analytics)** | Retail sales analytics on 10K+ transactions | PostgreSQL, Power BI |
@@ -85,18 +96,18 @@ Peer marketplace, sustainability habits and a recycling locator, taken from idea
 
 ### 🧠 How I build
 
-I use AI coding tools to write code, and I can read and debug it. Everything else is mine: finding the problem, the requirements, the design, the prompts, and the testing that proves it works before anyone else sees it.
+**Understand people → Decide → Build with AI → Test.**
 
-That raised a question I'm now researching with Dr. Townsend at Iowa State: when AI suggests a feature and you ship it, whose decision was it? [I wrote about it here →](https://www.linkedin.com/pulse/ghost-code-what-vibe-coders-dont-know-why-matters-mallineni-f3xic)
+AI writes most of the code, and I can read and debug it. The rest is mine: finding the problem, the requirements, the design, the prompts, and the testing that proves it works before anyone else sees it.
+
+That raised a question I studied for my master's research at Iowa State: when AI suggests a feature and you ship it, whose decision was it? For my own app, I chose the goal and the AI chose most of the features. [I wrote about it here →](https://www.linkedin.com/pulse/ghost-code-what-vibe-coders-dont-know-why-matters-mallineni-f3xic)
 
 ---
 
 <div align="center">
 
-📫 **Let's talk** · [Portfolio](https://venkatanarayanamallineni.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkat-n-m/) · [Email](mailto:venkata92212@gmail.com)
+📫 **Let's talk** · [Portfolio](https://venkatanarayanamallineni.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkatmallineni) · [Email](mailto:venkata92212@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=Venkatanarayanamallineni&style=flat-square&color=b07d8e&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Venkatanarayanamallineni&style=flat-square&color=8a6420&label=Profile+views" alt="Profile views" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6b2f3f,30:3d1e3a,65:1e1a3a,100:0b0d1a&height=110&section=footer" width="100%" alt="" />
