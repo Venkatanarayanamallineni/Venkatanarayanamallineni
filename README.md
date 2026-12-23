@@ -24,12 +24,16 @@
 
 **Most analysts hand over a document. I hand over the document and the working product.**
 
+Hire one person, get the one who finds the problem, writes the requirements, builds the fix and tries to break it before your customers do.
+
 - 🚀 Shipped **5 products**: an AI front desk, an MCP server, a Chrome extension, a campus dining guide and a sustainability app.
 - 🔍 Caught **1.15 million** duplicate rows hiding in 25.7M rows of Iowa sales data, then built the checks that keep them out.
 - ✈️ Kept **20+** aerospace documentation projects **98%** on time at Flatirons Solutions. Fixed one broken handoff: **25%** less rework, 10+ hours back every week.
 - 🎓 Aeronautical engineering graduate. M.S. in MIS from Iowa State's Ivy College of Business, Dec 2026.
 
 Got a messy problem? Good. I'm open to **AI Business Analyst**, **Business Analyst** and **AI Operations** roles from Jan 2027.
+
+<img src="./path.svg" width="100%" alt="Path: Aeronautical engineering 2019 to 2023, Flatirons Solutions 2022 to 2023, M.S. MIS at Iowa State 2024 to Dec 2026, next team from Jan 2027" />
 
 ---
 
@@ -56,6 +60,17 @@ Got a messy problem? Good. I'm open to **AI Business Analyst**, **Business Analy
 ---
 
 ### 📊 Featured work
+
+<div align="center">
+
+**Click a card. They all go somewhere real.**
+
+<a href="https://www.getsay2.com"><img src="./card-say2.svg" width="49%" alt="say2, AI front desk: 184/184 test questions right" /></a>
+<a href="https://github.com/thetinichaos/rolvi"><img src="./card-rolvi.svg" width="49%" alt="Rolvi, MCP server that compares job offers" /></a>
+<a href="https://public.tableau.com/views/AmesIowa/Story"><img src="./card-ames.svg" width="49%" alt="Ames sales: 1.15M duplicate rows caught in 25.7M" /></a>
+<a href="https://chromewebstore.google.com/detail/bdlohhhpedhehkailepmjbjaagjolbfm"><img src="./card-tunerover.svg" width="49%" alt="TuneRover, playlist extension with 700+ installs" /></a>
+
+</div>
 
 #### 🌉 [say2](https://www.getsay2.com) · an AI front desk for small businesses
 Small shops have nobody at the front desk at 10 PM. say2 is built to fix that. Paste a website link and say2 reads its pages and PDFs, then answers customers right on the site, with a source for each answer. If the site doesn't say, it asks the owner instead of guessing, and one reply answers every customer after. I wrote 184 questions to break it: typos, slang, price traps, prompt attacks. It didn't break. Built solo.
@@ -94,6 +109,62 @@ Peer marketplace, sustainability habits and a recycling locator, taken from idea
 | 📈 **[Global Superstore Analytics](https://github.com/Venkatanarayanamallineni/Global-Superstore-Analytics)** | Retail sales analytics on 10K+ transactions | PostgreSQL, Power BI |
 
 </details>
+
+---
+
+### 🎤 Interview me right here
+
+Pick a question. Click it.
+
+<details>
+<summary><b>"AI writes your code. So what do you actually do?"</b></summary>
+<br>
+
+Everything that decides if the code is worth writing. I find the problem, write the requirements, choose what not to build, write the prompts, and test until I trust it. AI is my engineering team. I own every call.
+
+</details>
+
+<details>
+<summary><b>"184 out of 184? Come on. First try?"</b></summary>
+<br>
+
+No, and that's the good part. I built 5 made-up businesses designed to be hard and wrote questions to break say2: typos, slang, Spanish, French, price traps, prompt attacks. Every bug became a general rule plus a new test, never a patch for one site. 184/184 is where it ended. [Read every answer](https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md).
+
+</details>
+
+<details>
+<summary><b>"How do you know your numbers are right?"</b></summary>
+<br>
+
+I assume they are wrong first. In the Iowa sales data, 1,148,819 of 25.7M rows were copies. I removed them and set up 7 checks that stop a bad refresh. I also found a +153% football "lift" that looked amazing. It was a weekday effect, so I threw it out.
+
+</details>
+
+<details>
+<summary><b>"When would you NOT use AI?"</b></summary>
+<br>
+
+When the answer has to be exact. [Dining Now](https://venkatanarayanamallineni.github.io/Diningchat/) shows menus and allergens to ISU students, so it runs on plain rules. AI can invent a dish. Rules can't.
+
+</details>
+
+<details>
+<summary><b>"What did AI get wrong on you?"</b></summary>
+<br>
+
+On Cynergy it told me everything worked. My own testing found an exposed API key and a login that accepted any email. That became my master's research: what AI decides when you build with it, and what to check before you ship.
+
+</details>
+
+<details>
+<summary><b>"Have you fixed anything in a real company?"</b></summary>
+<br>
+
+Yes. At Flatirons Solutions a team handoff kept sending work back. I fixed the handoff: 25% less rework, 10+ hours saved every week, with 20+ aerospace documentation projects running 98% on time.
+
+</details>
+
+**Got a harder one?** [Send it to me](mailto:venkata92212@gmail.com?subject=A%20harder%20question). I like those.
 
 ---
 
